@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Nikolaus Huber",
-    "section": "",
-    "text": "I’m a Research Associate at the University of Cambridge, where my work focuses on program verification in the context of climate science.\nPreviously, I completed my PhD in the Embedded Systems group at Uppsala University.\nMy research interests include:"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Nikolaus Huber",
-    "section": "Education",
-    "text": "Education\n\nPhD Computer Science — Embedded Systems\nUppsala University, Sweden (2019–2025)\nDissertation: Types and Time: Languages, Tools, and Methods for Reliable Systems Engineering\n\n\nMSc Space Technology — Spacecraft Design\nLuleå University of Technology, Sweden (2017–2019)\nThesis: Porting Zephyr RTOS to the LEON/GRLIB SoC SPARC v8 architecture\n\n\nBSc Engineering Physics\nVienna University of Technology, Austria (2012–2017)\nThesis: Extending the Software Environment of the qBounce Platform"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Python Code Generation for Isabelle/HOL\nNikolaus Huber, Roly Perera, Dominic Orchard\nPreprint\n   \n\nCompiling the Mimosa programming language to RTOS tasks\nNikolaus Huber, Susanne Graf, Philipp Rümmer, Wang Yi\nPreprint\n \n\nMimosa: A Language for Asynchronous Implementation of Embedded Systems Software\nNikolaus Huber, Susanne Graf, Philipp Rümmer, Wang Yi\nInternational Conference on Coordination Models and Languages (COORDINATION) 2025\n   \n\nDynamic Verification of OCaml Software with Gospel and Ortac/QCheck-STM\nNikolaus Huber, Naomi Spargo, Nicolas Osborne, Samuel Hym, Jan Midtgaard\nInternational Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS) 2025\nLecture Notes in Computer Science, vol. 15698, pp. 3–22, © Springer-Verlag 2025\nETAPS Distinguished Paper & ETAPS 2025 Best Tool Paper Award\n    \n\nTiming is all you need\nS. Graf, B. Jonsson, B. Khodabandeloo, C. Huang, N. Huber, P. Rümmer, W. Yi\nHinchey, M., Steffen, B. (eds) The Combined Power of Research, Education, and Dissemination: Essays Dedicated to Tiziana Margaria on the Occasion of Her 60th Birthday\nLecture Notes in Computer Science, vol. 15240, pp. 259–279, © Springer-Verlag 2024\n \n\nAn Encoding of Interaction Nets in OCaml\nNikolaus Huber, Wang Yi\nProceedings of the Fourteenth and Fifteenth International Workshop on Graph Computation Models (GCM 2023 and 2024)\nElectronic Proceedings in Theoretical Computer Science, vol. 417, pp. 1–16, 2025"
-  },
-  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
@@ -47,6 +26,27 @@
     "title": "Teaching",
     "section": "Luleå University of Technology",
     "text": "Luleå University of Technology\nD0001R — Microcomputer Engineering with Space Applications\nTeaching assistant (2017)\nR7018R — Spacecraft On-board Data Handling\nTeaching assistant (2017)"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "PurePy: A Functional Subset of Python for Scientific Computing\nTobias Antensteiner, Cristina David, Weilin He, Nikolaus Huber, Dominic Orchard, Jacob Pake, Roly Perera\nUnder submission\n  \n\nPython Zenodo Generation for Isabelle/HOL\nNikolaus Huber, Roly Perera, Dominic Orchard\nUnder submission\n   \n\nFLight: A Mechanised Semantics for a Subset of Fortran\nChinmayi Baramashetru, Nikolaus Huber, Dominic Orchard Under submission\n  \n\nCompiling the Mimosa programming language to RTOS tasks\nNikolaus Huber, Susanne Graf, Philipp Rümmer, Wang Yi\nPreprint\n \n\nMimosa: A Language for Asynchronous Implementation of Embedded Systems Software\nNikolaus Huber, Susanne Graf, Philipp Rümmer, Wang Yi\nInternational Conference on Coordination Models and Languages (COORDINATION) 2025\n   \n\nDynamic Verification of OCaml Software with Gospel and Ortac/QCheck-STM\nNikolaus Huber, Naomi Spargo, Nicolas Osborne, Samuel Hym, Jan Midtgaard\nInternational Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS) 2025\nLecture Notes in Computer Science, vol. 15698, pp. 3–22, © Springer-Verlag 2025\nETAPS Distinguished Paper & ETAPS 2025 Best Tool Paper Award\n    \n\nTiming is all you need\nS. Graf, B. Jonsson, B. Khodabandeloo, C. Huang, N. Huber, P. Rümmer, W. Yi\nHinchey, M., Steffen, B. (eds) The Combined Power of Research, Education, and Dissemination: Essays Dedicated to Tiziana Margaria on the Occasion of Her 60th Birthday\nLecture Notes in Computer Science, vol. 15240, pp. 259–279, © Springer-Verlag 2024\n \n\nAn Encoding of Interaction Nets in OCaml\nNikolaus Huber, Wang Yi\nProceedings of the Fourteenth and Fifteenth International Workshop on Graph Computation Models (GCM 2023 and 2024)\nElectronic Proceedings in Theoretical Computer Science, vol. 417, pp. 1–16, 2025"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nikolaus Huber",
+    "section": "",
+    "text": "I’m a Research Associate at the University of Cambridge, where my work focuses on program verification in the context of climate science.\nPreviously, I completed my PhD in the Embedded Systems group at Uppsala University.\nMy research interests include:"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Nikolaus Huber",
+    "section": "Education",
+    "text": "Education\n\nPhD Computer Science — Embedded Systems\nUppsala University, Sweden (2019–2025)\nDissertation: Types and Time: Languages, Tools, and Methods for Reliable Systems Engineering\n\n\nMSc Space Technology — Spacecraft Design\nLuleå University of Technology, Sweden (2017–2019)\nThesis: Porting Zephyr RTOS to the LEON/GRLIB SoC SPARC v8 architecture\n\n\nBSc Engineering Physics\nVienna University of Technology, Austria (2012–2017)\nThesis: Extending the Software Environment of the qBounce Platform"
   },
   {
     "objectID": "projects.html",
