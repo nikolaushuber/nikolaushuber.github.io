@@ -2,13 +2,31 @@
 title: "Publications"
 ---
 
-**Python Code Generation for Isabelle/HOL**  
+**PurePy: A Functional Subset of Python for Scientific Computing**   
+Tobias Antensteiner, Cristina David, Weilin He, Nikolaus Huber, Dominic Orchard, Jacob Pake, Roly Perera  
+Under submission  
+[![PDF](https://img.shields.io/badge/PDF-red?)](papers/purepy.pdf){target="_blank"}
+[![Website](https://img.shields.io/badge/Website-yellow?)](https://purepy-org.github.io){target="_blank"}
+[![GitHub](https://img.shields.io/badge/GitHub-gray?)](https://github.com/purepy-org/purepy-spec){target="_blank"}
+
+---
+
+**Python Zenodo Generation for Isabelle/HOL**  
 Nikolaus Huber, Roly Perera, Dominic Orchard  
-Preprint  
+Under submission  
 [![DOI](https://img.shields.io/badge/DOI-blue?)](https://doi.org/10.48550/arXiv.2611.22613){target="_blank"}
 [![PDF](https://img.shields.io/badge/PDF-red?)](https://arxiv.org/pdf/2611.22613){target="_blank"}
-[![Code](https://img.shields.io/badge/Code-green?)](https://zenodo.org/records/24106993){target="_blank"}
+[![Zenodo](https://img.shields.io/badge/Zenodo-green?)](https://zenodo.org/records/24106993){target="_blank"}
 [![GitHub](https://img.shields.io/badge/GitHub-gray?)](https://github.com/pure-py/isabelle-python-codegen){target="_blank"}
+
+---
+
+**FLight: A Mechanised Semantics for a Subset of Fortran**  
+Chinmayi Baramashetru, Nikolaus Huber, Dominic Orchard 
+Under submission  
+[![PDF](https://img.shields.io/badge/PDF-red?)](https://plas4sci.github.io/assets/oopsla26-preprint.pdf){target="_blank"}
+[![Website](https://img.shields.io/badge/Website-yellow?)](https://plas4sci.github.io/flight){target="_blank"}
+[![GitHub](https://img.shields.io/badge/GitHub-gray?)](https://github.com/plas4sci/FLight-Artefact){target="_blank"}
 
 ---
 
@@ -25,7 +43,7 @@ Nikolaus Huber, Susanne Graf, Philipp Rümmer, Wang Yi
 International Conference on Coordination Models and Languages (COORDINATION) 2025  
 [![DOI](https://img.shields.io/badge/DOI-blue?)](https://doi.org/10.1007/978-3-031-95589-1_5){target="_blank"}
 [![PDF](https://img.shields.io/badge/PDF-red?)](https://arxiv.org/pdf/2503.02557){target="_blank"}
-[![Code](https://img.shields.io/badge/Code-green?)](https://doi.org/10.5281/zenodo.14963241){target="_blank"}
+[![Zenodo](https://img.shields.io/badge/Zenodo-green?)](https://doi.org/10.5281/zenodo.14963241){target="_blank"}
 [![Slides](https://img.shields.io/badge/Slides-orange?)](https://www.n-huber.eu/coordination2025_presentation/){target="_blank"}
 
 ---
@@ -37,7 +55,7 @@ Lecture Notes in Computer Science, vol. 15698, pp. 3–22, © Springer-Verlag 20
 <span style="color: orange">*ETAPS Distinguished Paper & ETAPS 2025 Best Tool Paper Award*</span>  
 [![DOI](https://img.shields.io/badge/DOI-blue?)](https://doi.org/10.1007/978-3-031-90660-2_1){target="_blank"}
 [![PDF](https://img.shields.io/badge/PDF-red?)](papers/tacas2025.pdf){target="_blank"}
-[![Code](https://img.shields.io/badge/Code-green?)](https://doi.org/10.5281/zenodo.13988146){target="_blank"}
+[![Zenodo](https://img.shields.io/badge/Zenodo-green?)](https://doi.org/10.5281/zenodo.13988146){target="_blank"}
 [![GitHub](https://img.shields.io/badge/GitHub-gray?)](https://github.com/ocaml-gospel/ortac){target="_blank"}
 [![Slides](https://img.shields.io/badge/Slides-orange?)](https://www.n-huber.eu/tacas-presentation){target="_blank"}
 
@@ -58,5 +76,5 @@ Proceedings of the Fourteenth and Fifteenth International Workshop on Graph Comp
 Electronic Proceedings in Theoretical Computer Science, vol. 417, pp. 1–16, 2025  
 [![DOI](https://img.shields.io/badge/DOI-blue?)](https://dx.doi.org/10.4204/EPTCS.417.1){target="_blank"}
 [![PDF](https://img.shields.io/badge/PDF-red?)](papers/gcm2024.pdf){target="_blank"}
-[![Code](https://img.shields.io/badge/Code-green?)](https://doi.org/10.5281/zenodo.12633477){target="_blank"}
+[![Zenodo](https://img.shields.io/badge/Zenodo-green?)](https://doi.org/10.5281/zenodo.12633477){target="_blank"}
 [![Slides](https://img.shields.io/badge/Slides-orange?)](https://www.n-huber.eu/gcm24_presentation){target="_blank"}
