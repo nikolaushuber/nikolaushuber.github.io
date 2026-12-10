@@ -11,7 +11,7 @@ Under submission
 
 ---
 
-**Python Zenodo Generation for Isabelle/HOL**  
+**Python Code Generation for Isabelle/HOL**  
 Nikolaus Huber, Roly Perera, Dominic Orchard  
 Under submission  
 [![DOI](https://img.shields.io/badge/DOI-blue?)](https://doi.org/10.48550/arXiv.2611.22613){target="_blank"}
