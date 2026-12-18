@@ -26,7 +26,27 @@ and visualisation.
 
 <div class="project-logo">
 
-![](images/fortl-logo.png){width=120}
+![](images/cosi-logo.png){width=120}
+
+</div>
+
+<div class="project-content">
+
+### [Cosi](https://github.com/Cambridge-ICCS/cosi-lang)
+
+Cosi is a (research prototype) programming language for scientific and numerical 
+computing that enables more lightweight descriptions of the intended domain 
+compared to traditional general-purpose programming languages.
+
+</div>
+
+:::
+
+::: {.project}
+
+<div class="project-logo">
+
+![](images/flight-logo.png){width=120}
 
 </div>
 
