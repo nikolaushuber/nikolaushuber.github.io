@@ -5,7 +5,8 @@ title: "Publications"
 **PurePy: A Functional Subset of Python for Scientific Computing**   
 Tobias Antensteiner, Cristina David, Weilin He, Nikolaus Huber, Dominic Orchard, Jacob Pake, Roly Perera  
 Under submission  
-[![PDF](https://img.shields.io/badge/PDF-red?)](papers/purepy.pdf){target="_blank"}
+[![DOI](https://img.shields.io/badge/DOI-blue?)](https://arxiv.org/abs/2612.11764){target="_blank"}
+[![PDF](https://img.shields.io/badge/PDF-red?)](https://arxiv.org/pdf/2612.11764){target="_blank"}
 [![Website](https://img.shields.io/badge/Website-yellow?)](https://purepy-org.github.io){target="_blank"}
 [![GitHub](https://img.shields.io/badge/GitHub-gray?)](https://github.com/purepy-org/purepy-spec){target="_blank"}
 
