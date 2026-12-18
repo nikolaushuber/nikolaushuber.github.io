@@ -52,13 +52,12 @@ compared to traditional general-purpose programming languages.
 
 <div class="project-content">
 
-### [Fortl](https://github.com/plas4sci/fortl)
+### [FLight](https://plas4sci.github.io/flight)
 
-Fortl is a statically typed programming language for scientific and numerical computing built around graded types. 
-By enriching types with domain-specific properties, Fortl enables scientific intent, 
-model assumptions, and correctness properties to be expressed directly in code and verified statically. 
-With a Python-inspired syntax, it combines expressive, reliable scientific programming with a low barrier to entry for
-users working in the scientific computing domain.
+FLight is a formalised core subset of Fortran 90 and Fortran 2023, taking Fortran 
+2023 as the ground truth for the features the two standards share. We intend FLight 
+to serve as the core from which a verified Fortran compiler and other tooling can 
+be built and verified, shoring up the foundations of modern scientific computing.
 
 </div>
 
